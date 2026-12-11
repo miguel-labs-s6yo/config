@@ -1,0 +1,2 @@
+# config
+self-hosting everything.
